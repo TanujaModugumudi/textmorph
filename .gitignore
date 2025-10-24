@@ -1,0 +1,56 @@
+# 🧠 Python cache and build files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.sqlite3
+*.db
+*.egg-info/
+*.egg
+*.manifest
+*.spec
+
+# 🧰 Virtual environment
+venv/
+env/
+ENV/
+.venv/
+.conda/
+
+# ⚙️ Environment & config files (keep secrets safe)
+.env
+.env.local
+.env.*
+!.env.example  # Allow an example file without secrets
+
+# 🧱 OS files
+.DS_Store
+Thumbs.db
+
+# 📦 Dependency files
+pip-log.txt
+pip-delete-this-directory.txt
+
+# 🧑‍💻 IDE-specific files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# 📸 Streamlit cache
+.streamlit/
+.streamlit/cache/
+.streamlit/config.toml
+
+# 📁 Logs and temporary files
+logs/
+tmp/
+*.tmp
+
+# 🧪 Jupyter and notebook checkpoints
+.ipynb_checkpoints
+
+# 📄 Other temporary data
+*.bak
+*.swp

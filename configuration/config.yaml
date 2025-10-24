@@ -1,0 +1,23 @@
+models:
+  extractive:
+    name: "facebook/bart-large-cnn"
+    max_length: 200
+    min_length: 50
+
+  abstractive:
+    name: "facebook/bart-large-xsum"
+    max_length: 150
+    min_length: 30
+
+paraphrasing:
+  model_name: "groq-llm"
+  temperature: 0.7
+  top_p: 0.9
+
+settings:
+  cache: true
+  output_dir: "outputs/"
+
+logging:
+  log_file: "logs/app.log"
+  log_level: "INFO"
